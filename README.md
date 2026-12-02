@@ -1,5 +1,6 @@
 # Metaproteómica de la microbiota humana: optimización y aplicación en COVID persistente y sepsis bacteriana
 En este repositorio se encuentran todas las tablas suplementarias empleadas y mencionadas en la tesis doctoral de Carmen García Durán titulada **Metaproteómica de la microbiota humana: optimización y aplicación en COVID persistente y sepsis bacteriana**, dirigida por las doctoras Concha Gil y Lucía Monteoliva.
+El material suplementario se encuentra dividido en función del capítulo correspondiente de la tesis y las descripciones de las tablas se encuentran recopilas en los archivos *Read* de cada capítulo.
 
 Esta tesis se realizó en el Departamento de Microbiología y Parasitología de la Universidad Complutense de Madrid gracias a la concesión de diferentes ayudas y contratos de investigación:
 - Contrato de personal investigador proyecto específico (RTI2018-094004-B-I00). Universidad Complutense de Madrid.
